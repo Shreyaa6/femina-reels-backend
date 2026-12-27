@@ -1,0 +1,21 @@
+{
+  "name": "femina-reels-backend",
+  "version": "1.0.0",
+  "description": "Lightweight Vercel serverless backend for fetching Femina Exclusif Instagram Reels via the Meta Graph API for Shopify.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "check": "node --check api/reels.js && node --check lib/instagram.js"
+  },
+  "keywords": [
+    "instagram",
+    "reels",
+    "meta-graph-api",
+    "shopify",
+    "vercel",
+    "serverless"
+  ],
+  "license": "PRIVATE"
+}
