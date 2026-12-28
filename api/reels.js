@@ -173,6 +173,9 @@ export default async function handler(req, res) {
     // Log only non-sensitive error metadata
     console.error('[api/reels] Failed to fetch Reels:', {
       name: error?.name || 'Error',
+      message: error instanceof InstagramApiError
+        ? error.message
+        : (error?.message || 'Unexpected non-Instagram error'),
       code: error instanceof InstagramApiError ? error.code : null,
       statusCode: error instanceof InstagramApiError ? error.statusCode : 500,
       isAuthError: error instanceof InstagramApiError ? error.isAuthError : false,
